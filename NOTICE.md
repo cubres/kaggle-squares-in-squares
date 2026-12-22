@@ -1,6 +1,6 @@
 # Attribution and reuse
 
-Original experiment code and explanatory material in this package follow the **CC BY 4.0** terms used for our published frozen-input dataset. Attribute `prvsiyan / cubres`, link the source, and identify changes. See the [license terms](https://creativecommons.org/licenses/by/4.0/).
+Our own programs are under the MIT licence (see LICENSE). Explanatory material in this package follows the **CC BY 4.0** terms used for our published frozen-input dataset. Attribute `prvsiyan / cubres`, link the source, and identify changes. See the [license terms](https://creativecommons.org/licenses/by/4.0/).
 
 Public numerical seeds retain their own source credits. The refreshed catalogue is `franciscouzo/square-packing` at commit `1c1715399709bc955e9b402947ab8b52bbacdfc3`. Per-witness records in the frozen dataset identify the constructors, source URLs, original hashes, and nested credits. We do not claim those constructions as our discoveries or grant a blanket license over third-party material.
 

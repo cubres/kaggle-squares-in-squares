@@ -18,7 +18,7 @@ A linear program moves the square centres while the angles stay fixed. It then t
 |---|---|
 | [run_experiment.py](run_experiment.py) | Runs the refinement for one size |
 | [contact_experiment.py](contact_experiment.py), [apply_refresh.py](apply_refresh.py) | Contact-axis experiment and bundle loader |
-| [results/](results) | Scores, ablation and failed attempts |
+| [results/](results) | Scores, ablation and failed attempts; newest: [sizes improved on 22 December 2026](results/2026-12-22-improved-sizes.md) |
 | [provenance.json](provenance.json), [artifact-hashes.json](artifact-hashes.json) | Input and output hashes |
 
 Working log: [docs/LOG.md](docs/LOG.md).
@@ -43,4 +43,8 @@ The two input files are not in the repository. Get the seeds from [version 2 of 
 - Earlier layouts: `avazaku/squarecraft-beyond-the-grid-22-7417-lb` V1 and `lightningv08/22-6034-cuda-sweep-credited-packing-seeds` V2.
 - [Public notebook](https://www.kaggle.com/code/prvsiyan/a-square-deal-research-to-verified-packings).
 
-Terms for our code and for third-party material are in [NOTICE.md](NOTICE.md).
+Terms for text and third-party material are in [NOTICE.md](NOTICE.md).
+
+## Licence
+
+Our own programs are under the [MIT licence](LICENSE). Text and third-party material: see [NOTICE.md](NOTICE.md).
